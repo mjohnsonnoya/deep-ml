@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T21:45:26.370Z",
+  "generated_at": "2026-11-29T16:41:18.139Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -279,6 +279,19 @@
       "path": "problems/0184-empirical-probability-mass-function-pmf",
       "first_solved_at": "2026-11-09T01:38:33.081Z",
       "last_pushed_at": "2026-11-09T01:38:33.081Z",
+      "language": "python",
+      "lines": 22
+    },
+    "problem:4": {
+      "kind": "problem",
+      "id": "4",
+      "title": "Calculate Mean by Row or Column",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/4",
+      "path": "problems/0004-calculate-mean-by-row-or-column",
+      "first_solved_at": "2026-11-29T16:41:17.420Z",
+      "last_pushed_at": "2026-11-29T16:41:17.420Z",
       "language": "python",
       "lines": 22
     }
