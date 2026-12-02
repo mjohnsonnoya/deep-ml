@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T23:30:10.076Z",
+  "generated_at": "2026-12-02T23:36:35.588Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -304,7 +304,7 @@
       "url": "https://www.deep-ml.com/math-problems/11",
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-11-29T17:00:36.252Z",
-      "last_pushed_at": "2026-11-29T17:00:36.252Z"
+      "last_pushed_at": "2026-12-02T23:36:34.874Z"
     },
     "math:12": {
       "kind": "math",
