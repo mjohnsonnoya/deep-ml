@@ -7,5 +7,10 @@ def empirical_pmf(samples):
     # TODO: Implement the function
     counts = Counter(samples)
 
-    return [(key, count/len(samples)) for key, count in counts.items()]
+    pmf = []
+
+    for key, value in counts.items():
+        pmf.append((key, value/len(samples)))
     
+    return pmf
+
