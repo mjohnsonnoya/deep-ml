@@ -15,20 +15,14 @@ def compute_norm(arr: np.ndarray, norm_type: str) -> float:
         The computed norm as a float
     """
     # Your code here
-    if norm_type == "linf":
-        return float(np.max(np.abs(arr)))
-    
-    elif norm_type == 'frobenius':
+    if norm_type == 'linf':
+        return np.max([np.abs(val) for val in arr.flatten()])
+    if norm_type == 'frobenius':
         if arr.ndim != 2:
-            raise ValueError('Array must be 2D')
-
-        return np.linalg.norm(arr)
-    
-    elif norm_type == 'l2':
-        return np.linalg.norm(arr)
-    
-    elif norm_type == 'l1':
-        return np.linalg.norm(arr.ravel(), ord=1)
-    
-    else:
-        raise ValueError('Not a valid norm_type')
+            raise ValueError
+        else:
+            return np.sqrt(sum(val**2 for val in arr.flatten()))
+    if norm_type == 'l1':
+        return sum(np.abs(val) for val in arr.flatten()) 
+    if norm_type == 'l2':
+        return np.sqrt(sum(val**2 for val in arr.flatten()))
