@@ -19,7 +19,6 @@ def linear_regression_gradient_descent(X: np.ndarray, y: np.ndarray, alpha: floa
 
     # Your code here: implement gradient descent
     for _ in range(iterations):
-        print()
         theta = theta - alpha * 1/m * X.T @ (X @ theta - y)
 
     return theta.flatten()
