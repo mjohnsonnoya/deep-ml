@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:31:08.997Z",
+  "generated_at": "2026-12-20T17:34:11.421Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -106,7 +106,7 @@
       "url": "https://www.deep-ml.com/problems/2",
       "path": "problems/0002-transpose-of-a-matrix",
       "first_solved_at": "2026-10-18T04:02:26.112Z",
-      "last_pushed_at": "2026-11-01T19:07:03.313Z",
+      "last_pushed_at": "2026-12-20T17:34:10.676Z",
       "language": "python",
       "lines": 25
     },

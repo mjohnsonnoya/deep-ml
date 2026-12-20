@@ -9,16 +9,16 @@ def transpose_matrix(a: list[list[int|float]]) -> list[list[int|float]]:
         The transposed matrix of shape (n, m)
     """
     # Your code here
-    m = len(a)
-    n = len(a[0])
+    nrows = len(a)
+    ncols = len(a[0])
 
     ans = []
-    for c in range(n):
+
+    for col in range(ncols):
         new_row = []
-        for r in range(m):
-            new_row.append(a[r][c])
-        
+        for row in range(nrows):
+            new_row.append(a[row][col])
         ans.append(new_row)
 
+
     return ans
-        
