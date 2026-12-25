@@ -15,18 +15,16 @@ def gradient_direction_magnitude(gradient: list) -> dict:
     """
     # Your code here
     magnitude = np.sqrt(sum(val ** 2 for val in gradient))
-
     if magnitude == 0:
         return {
-        'magnitude': magnitude,
-        'direction': gradient,
-        'descent_direction': gradient
-    }
-    direction = [val/magnitude for val in gradient]
-    descent_direction = [-1 * val for val in direction]
-
-    return {
-        'magnitude': magnitude,
-        'direction': direction,
-        'descent_direction': descent_direction
-    }
+            'magnitude': magnitude,
+            'direction': [0.0 for _ in gradient],
+            'descent_direction': [0.0 for _ in gradient],
+        }
+    
+    else:
+        return {
+            'magnitude': magnitude,
+            'direction': [val / magnitude for val in gradient],
+            'descent_direction': [-val / magnitude for val in gradient],
+        }
